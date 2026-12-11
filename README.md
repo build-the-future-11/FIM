@@ -1,5 +1,7 @@
 # Fabric-Induced Memory (FIM)
 
+[Computational overview and recorded source provenance](COMPUTATIONAL_GUIDE.md)
+
 **Publication:** Internal archival package only. External venue submit not authorized.
 
 
