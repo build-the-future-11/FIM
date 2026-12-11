@@ -1,17 +1,9 @@
-# Fabric-Induced Memory — historical archive
+# FIM — archived experiments
 
-Python/PyTorch research on structured memory for predicting dynamical systems, including learned trace retrieval, stochastic dynamics and spectral diagnostics.
+The original Fabric-Induced Memory implementation and experiments are preserved here. The [maintained repository](https://github.com/THE-BU1LD/Fabric-Induced-Memory) is the place to start for new work.
 
-**For active development, use the [canonical FIM repository](https://github.com/THE-BU1LD/Fabric-Induced-Memory).** This archive preserves the original experiments and manuscript lineage; it is not a separate replication.
+[Model](fim/models/fim_model.py) · [Memory](fim/memory/) · [Reproduction](REPRODUCE.md)
 
-## Explore
+The original shared-minibatch study is historical evidence, not an independent replication or a trajectory-isolated result.
 
-- [Core model](fim/models/fim_model.py)
-- [Memory implementation](fim/memory/)
-- [Numerical dynamics and operators](fim/core/)
-- [Historical reproduction instructions](REPRODUCE.md)
-- [Source history and computational guide](COMPUTATIONAL_GUIDE.md)
-
-## Research status
-
-The earlier shared-minibatch experiment is retired as current mechanism evidence. Archived outputs are retained without relabeling or rerunning the study. [Research truth](RESEARCH_TRUTH.md) · [Full project reference](PROJECT_REFERENCE.md)
+[Research notes](RESEARCH_TRUTH.md) · [Development history](COMPUTATIONAL_GUIDE.md) · [Detailed documentation](PROJECT_REFERENCE.md)
