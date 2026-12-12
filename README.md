@@ -2,7 +2,11 @@
 
 The original Fabric-Induced Memory implementation and experiments are preserved here. The [maintained repository](https://github.com/THE-BU1LD/Fabric-Induced-Memory) is the place to start for new work.
 
-[Model](fim/models/fim_model.py) · [Memory](fim/memory/) · [Reproduction](REPRODUCE.md)
+| Question | Start here |
+| --- | --- |
+| How was the archived model implemented? | [Model](fim/models/fim_model.py) and [memory code](fim/memory/) |
+| Which results belong to this snapshot? | [Reproduction notes](REPRODUCE.md#L1-L14) |
+| Where is the current implementation? | [Maintained model](https://github.com/THE-BU1LD/Fabric-Induced-Memory/blob/main/fim/models/fim_model.py) |
 
 ## How to interpret the archive
 
